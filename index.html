@@ -1,271 +1,306 @@
-```html
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+ <!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>دعم مصطفى جيمرز</title>
+<title>Support Mustafa Gamers</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Cairo', sans-serif;
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
 }
 
-body {
-    background: linear-gradient(-45deg,#050816,#0a1c3d,#081b33,#020617);
-    background-size: 400% 400%;
-    animation: bg 12s ease infinite;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    padding: 20px 0;
+body{
+
+background:linear-gradient(-45deg,#050816,#0a1c3d,#081b33,#020617);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+min-height:100vh;
+
+overflow:auto;
+
 }
 
-@keyframes bg {
-    0% {background-position:0% 50%;}
-    50% {background-position:100% 50%;}
-    100% {background-position:0% 50%;}
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
 }
 
-.card {
-    width: 400px;
-    max-width: 92%;
-    background: rgba(255,255,255,.08);
-    backdrop-filter: blur(15px);
-    border: 1px solid rgba(255,255,255,.15);
-    border-radius: 25px;
-    padding: 25px;
-    text-align: center;
-    box-shadow: 0 0 40px rgba(0,170,255,.25);
-    animation: show .8s;
+.card{
+
+width:380px;
+max-width:92%;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:25px;
+
+padding:30px;
+
+text-align:center;
+
+box-shadow:0 0 40px rgba(0,170,255,.25);
+
+animation:show .8s;
+
 }
 
-@keyframes show {
-    from {opacity:0; transform:translateY(30px);}
-    to {opacity:1; transform:translateY(0);}
+@keyframes show{
+
+from{
+opacity:0;
+transform:translateY(30px);
 }
 
-.logo {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
-    border: 4px solid #00bfff;
-    object-fit: cover;
-    box-shadow: 0 0 25px #00bfff;
-    margin-bottom: 12px;
+to{
+opacity:1;
+transform:translateY(0);
 }
 
-h1 {
-    color: white;
-    font-size: 27px;
 }
 
-.subtitle {
-    color: #cfd8dc;
-    margin-top: 8px;
-    margin-bottom: 25px;
+.logo{
+
+width:130px;
+height:130px;
+
+border-radius:50%;
+
+border:4px solid #00bfff;
+
+object-fit:cover;
+
+box-shadow:0 0 25px #00bfff;
+
+margin-bottom:15px;
+
 }
 
-.box {
-    background: rgba(255,255,255,.06);
-    padding: 17px;
-    border-radius: 18px;
-    margin-bottom: 15px;
-    text-align: right;
-    border: 1px solid rgba(255,255,255,.07);
+h1{
+
+color:white;
+font-size:28px;
+
 }
 
-.box h2 {
-    color: #00d4ff;
-    font-size: 19px;
-    margin-bottom: 5px;
+p{
+
+color:#cfd8dc;
+margin-top:8px;
+margin-bottom:25px;
+
 }
 
-.description {
-    color: #b0bec5;
-    font-size: 13px;
-    margin-bottom: 12px;
+.box{
+
+background:rgba(255,255,255,.05);
+
+padding:18px;
+
+border-radius:18px;
+
+margin-bottom:18px;
+
 }
 
-.address {
-    direction: ltr;
-    text-align: center;
-    word-break: break-all;
-    color: white;
-    font-size: 14px;
-    background: rgba(0,0,0,.2);
-    padding: 10px;
-    border-radius: 9px;
+.box h2{
+
+color:#00d4ff;
+margin-bottom:10px;
+
 }
 
-button {
-    margin-top: 12px;
-    width: 100%;
-    padding: 12px;
-    border: none;
-    border-radius: 12px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    color: white;
-    background: linear-gradient(90deg,#00bfff,#007bff);
-    transition: .3s;
+.address{
+
+word-break:break-all;
+color:white;
+font-size:14px;
+
 }
 
-button:hover {
-    transform: scale(1.03);
-    box-shadow: 0 0 20px #00bfff;
+button{
+
+margin-top:15px;
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+border-radius:12px;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+color:white;
+
+background:linear-gradient(90deg,#00bfff,#007bff);
+
 }
 
-.footer {
-    margin-top: 20px;
-    color: #ddd;
-    font-size: 13px;
+button:hover{
+
+transform:scale(1.04);
+
+box-shadow:0 0 20px #00bfff;
+
 }
 
-.toast {
-    position: fixed;
-    bottom: 25px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #00c853;
-    color: white;
-    padding: 12px 22px;
-    border-radius: 12px;
-    display: none;
-    font-weight: bold;
-    white-space: nowrap;
+.footer{
+
+margin-top:20px;
+color:#ddd;
+font-size:13px;
+
 }
+
+.toast{
+
+position:fixed;
+
+bottom:25px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+background:#00c853;
+
+color:white;
+
+padding:12px 22px;
+
+border-radius:12px;
+
+display:none;
+
+font-weight:bold;
+
+}
+
 </style>
+
 </head>
 
 <body>
 
 <div class="card">
 
-    <img src="images/logo.png" class="logo">
+<img src="images/logo.png" class="logo">
 
-    <h1>Mustafa Gamers</h1>
 
-    <p class="subtitle">
-        دعمكم يشجعنا على الاستمرار ❤️
-    </p>
+<h1>Mustafa Gamers</h1>
 
-    <!-- كي كارد -->
-    <div class="box">
-        <h2>💳 ماستر كارد  (Qi Card)</h2>
-        <p class="description">
-            رقم بطاقة كي كارد
-        </p>
-        <div class="address" id="super">8358546730</div>
-        <button onclick="copyText('8358546730')">
-            📋 نسخ رقم البطاقة
-        </button>
-    </div>
+<p>
+دعمك يشجعنا على الاستمرار ❤️
+</p>
+ 
+<div class="box">
+    <h2><img src="images/superqi.png" style="width:25px; vertical-align:middle; margin-right:8px;"> ماستر كارد</h2>
+    <div class="address" id="super">8358546730</div>
+    <button onclick="copySuper()">📋 نسخ رقم البطاقة</button>
+</div>
+ 
+<div class="box">
+    <!-- تأكد من وضع صورك باسم usdt.png, asiacell.png, etc داخل مجلد images -->
+    <h2><img src="images/usdt.png" style="width:25px; vertical-align:middle; margin-right:8px;"> USDT (BEP20)</h2>
+    <div class="address" id="wallet">0x0e13211ff54d2bafa07359e3cec4668b36ace28e</div>
+    <button onclick="copyWallet()">📋 نسخ عنوان المحفظة</button>
+</div>
 
-    <!-- USDT -->
-    <div class="box">
-        <h2>💵 دولار رقمي (USDT)</h2>
-        <p class="description">
-            للتحويل بالدولار الرقمي عبر شبكة BEP20
-        </p>
-        <div class="address" id="wallet">
-            0x0e13211ff54d2bafa07359e3cec4668b36ace28e
-        </div>
-        <button onclick="copyText('0x0e13211ff54d2bafa07359e3cec4668b36ace28e')">
-            📋 نسخ عنوان المحفظة
-        </button>
-        <p class="description" style="margin-top:10px;margin-bottom:0;">
-            ⚠️ تأكد من اختيار شبكة BEP20 قبل التحويل.
-        </p>
-    </div>
+<div class="box">
+    <h2><img src="images/asiacell.png" style="width:25px; vertical-align:middle; margin-right:8px;"> Asiacell</h2>
+    <div class="address" id="asiacell">07748708057</div>
+    <button onclick="copyAsiacell()">📋 نسخ الرقم</button>
+</div>
 
-    <!-- آسياسيل -->
-    <div class="box">
-        <h2>📱 آسياسيل (Asiacell)</h2>
-        <p class="description">
-            رقم آسياسيل الخاص بالدعم
-        </p>
-        <div class="address" id="asiacell">07748708057</div>
-        <button onclick="copyText('07748708057')">
-            📋 نسخ الرقم
-        </button>
-    </div>
 
-    <!-- باينانس -->
-    <div class="box">
-        <h2>🟡 باينانس (Binance)</h2>
-        <p class="description">
-            رقم حسابي على منصة باينانس
-        </p>
-        <div class="address" id="binance">1181910579</div>
-        <button onclick="copyText('1181910579')">
-            📋 نسخ رقم الحساب
-        </button>
-    </div>
+<div class="box">
+    <h2><img src="images/binance.png" style="width:25px; vertical-align:middle; margin-right:8px;"> Binance ID</h2>
+    <div class="address" id="binance">1181910579</div>
+    <button onclick="copyBinance()">📋 نسخ ID</button>
+</div>
 
-    <div class="footer">
-        ❤️ شكراً لكل شخص يدعمنا ❤️
-        <br>
-        دعمكم يعني لنا الكثير
-    </div>
+
+<div class="footer">
+
+❤️ Thank You For Your Support ❤️
+
+</div>
 
 </div>
 
 <div class="toast" id="toast">
-    تم النسخ بنجاح ✅
+
+Copied Successfully ✅
+
 </div>
 
 <script>
+ 
+ function copyBinance(){
+    navigator.clipboard.writeText("1181910579");
+    toast();
+}
 
-function copyText(text) {
+function copyAsiacell(){
+    navigator.clipboard.writeText("07748708057");
+    toast();
+}
 
-    if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text)
-        .then(() => showToast())
-        .catch(() => fallbackCopy(text));
-    } else {
-        fallbackCopy(text);
-    }
+function toast(){
+
+let t=document.getElementById("toast");
+
+t.style.display="block";
+
+setTimeout(()=>{
+
+t.style.display="none";
+
+},2000);
 
 }
 
-function fallbackCopy(text) {
+function copyWallet(){
 
-    let input = document.createElement("textarea");
-    input.value = text;
-    document.body.appendChild(input);
+navigator.clipboard.writeText("0x0e13211ff54d2bafa07359e3cec4668b36ace28e");
 
-    input.select();
-    input.setSelectionRange(0, 99999);
-
-    try {
-        document.execCommand("copy");
-        showToast();
-    } catch (e) {
-        alert("تعذر النسخ، حاول مرة أخرى");
-    }
-
-    document.body.removeChild(input);
+toast();
 
 }
 
-function showToast() {
+function copySuper(){
 
-    let t = document.getElementById("toast");
+navigator.clipboard.writeText("8358546730");
 
-    t.style.display = "block";
-
-    setTimeout(() => {
-        t.style.display = "none";
-    }, 2000);
+toast();
 
 }
 
@@ -273,4 +308,3 @@ function showToast() {
 
 </body>
 </html>
-```
